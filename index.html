@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="DOMITIA ofrece soluciones en vivienda, bienes raíces y valorización del hogar con un enfoque moderno, confiable y elegante."
+  >
+  <title>DOMITIA | Vivienda, inversión y hogar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio" aria-label="Ir al inicio de DOMITIA">
+        <div class="logo-mark">
+          <img class="logo-img" src="assets/logo-domitia.jpg" alt="Logo DOMITIA">
+        </div>
+        <span>DOMITIA</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Presentación principal">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-copy reveal is-visible">
+          <p class="hero-kicker">Bienes raíces y hogar con visión moderna</p>
+          <h1>Espacios con valor, decisiones con confianza.</h1>
+          <p>
+            En DOMITIA desarrollamos soluciones para vivienda, inversión y optimización del hogar con una mirada profesional, elegante y cercana.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn-outline btn-light-outline" href="#contacto">Solicitar asesoría</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal">
+          <div class="hero-panel-card">
+            <span class="hero-panel-label">Acompañamiento integral</span>
+            <h2>Invertir, habitar y transformar tu espacio puede ser más simple.</h2>
+            <ul>
+              <li>Asesoría inmobiliaria personalizada</li>
+              <li>Gestión y valorización de propiedades</li>
+              <li>Optimización funcional del hogar</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Nuestros Servicios</h2>
+          <p>Una propuesta clara y profesional para quienes buscan vivienda, inversión o renovación con respaldo.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card service-card reveal">
+            <div class="icon-badge">01</div>
+            <h3>Asesoría Inmobiliaria</h3>
+            <p>Te orientamos en procesos de compra, venta y arriendo con análisis estratégico y acompañamiento experto.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="icon-badge">02</div>
+            <h3>Gestión de Propiedades</h3>
+            <p>Organizamos la administración de inmuebles para mejorar rentabilidad, ocupación y experiencia del propietario.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="icon-badge">03</div>
+            <h3>Optimización del Hogar</h3>
+            <p>Rediseñamos espacios para elevar confort, funcionalidad y estética sin perder coherencia con tu estilo de vida.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="icon-badge">04</div>
+            <h3>Consultoría de Inversión</h3>
+            <p>Convertimos oportunidades inmobiliarias en decisiones más seguras a través de análisis técnico y visión práctica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Proyectos y Enfoques</h2>
+          <p>Explora las líneas de trabajo con las que DOMITIA acompaña a sus clientes.</p>
+        </div>
+
+        <div class="filter-buttons reveal" role="tablist" aria-label="Filtros de proyectos">
+          <button class="filter-btn active" data-filter="todos" type="button">Todos</button>
+          <button class="filter-btn" data-filter="vivienda" type="button">Vivienda</button>
+          <button class="filter-btn" data-filter="inversion" type="button">Inversión</button>
+          <button class="filter-btn" data-filter="hogar" type="button">Hogar</button>
+        </div>
+
+        <div class="card-grid projects-grid">
+          <article class="card project-card reveal" data-category="vivienda">
+            <div class="project-visual project-visual-home">
+              <img src="assets/logo-domitia.jpg" alt="Proyecto residencial DOMITIA">
+            </div>
+            <h3>Vivienda Residencial</h3>
+            <p>Selección de propiedades y acompañamiento para familias que priorizan bienestar, ubicación y proyección.</p>
+            <button class="btn btn-outline" type="button">Ver detalles</button>
+          </article>
+
+          <article class="card project-card reveal" data-category="inversion">
+            <div class="project-visual project-visual-invest">
+              <img src="assets/logo-domitia.jpg" alt="Inversión inmobiliaria DOMITIA">
+            </div>
+            <h3>Portafolio de Inversión</h3>
+            <p>Evaluamos oportunidades inmobiliarias con foco en valorización, estabilidad y retorno sostenible.</p>
+            <button class="btn btn-outline" type="button">Ver detalles</button>
+          </article>
+
+          <article class="card project-card reveal" data-category="hogar">
+            <div class="project-visual project-visual-space">
+              <img src="assets/logo-domitia.jpg" alt="Optimización del hogar DOMITIA">
+            </div>
+            <h3>Renovación del Hogar</h3>
+            <p>Mejoramos espacios interiores para hacerlos más funcionales, armónicos y alineados con tu rutina.</p>
+            <button class="btn btn-outline" type="button">Ver detalles</button>
+          </article>
+
+          <article class="card project-card reveal" data-category="vivienda">
+            <div class="project-visual project-visual-home">
+              <img src="assets/logo-domitia.jpg" alt="Acompañamiento de compra DOMITIA">
+            </div>
+            <h3>Compra Asistida</h3>
+            <p>Guiamos todo el proceso de decisión para compradores que buscan claridad, respaldo y confianza.</p>
+            <button class="btn btn-outline" type="button">Ver detalles</button>
+          </article>
+
+          <article class="card project-card reveal" data-category="inversion">
+            <div class="project-visual project-visual-invest">
+              <img src="assets/logo-domitia.jpg" alt="Gestión de activos DOMITIA">
+            </div>
+            <h3>Gestión de Activos</h3>
+            <p>Estrategias para propietarios que quieren mantener sus inmuebles activos, cuidados y competitivos.</p>
+            <button class="btn btn-outline" type="button">Ver detalles</button>
+          </article>
+
+          <article class="card project-card reveal" data-category="hogar">
+            <div class="project-visual project-visual-space">
+              <img src="assets/logo-domitia.jpg" alt="Diseño funcional DOMITIA">
+            </div>
+            <h3>Diseño Funcional</h3>
+            <p>Soluciones visuales y espaciales para hogares que necesitan orden, elegancia y mejor experiencia cotidiana.</p>
+            <button class="btn btn-outline" type="button">Ver detalles</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="nosotros">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Nuestra Esencia</h2>
+          <p>Valores que dan forma a cada recomendación, cada proyecto y cada relación con nuestros clientes.</p>
+        </div>
+
+        <div class="card-grid about-grid">
+          <article class="card about-card reveal">
+            <h3>Misión</h3>
+            <p>En Domitia, dirigimos proyectos de construcción, ingeniería e inmobiliarios con precisión técnica y visión estratégica, articulando cada fase con control, eficiencia y criterio profesional para transformar inversiones en resultados concretos y sostenibles.</p>
+          </article>
+
+          <article class="card about-card reveal">
+            <h3>Visión</h3>
+            <p>Posicionarnos como una empresa líder en la gestión de proyectos, reconocida por convertir desafíos complejos en soluciones ejecutables, aportando solidez técnica, confiabilidad y valor real al desarrollo inmobiliario, industrial y urbano.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>¿Por qué DOMITIA?</h2>
+          <p>Una experiencia más clara, humana y bien estructurada para tomar decisiones sobre tu patrimonio.</p>
+        </div>
+
+        <div class="card-grid benefits-grid">
+          <article class="card benefit-card reveal">
+            <h3>Confianza</h3>
+            <p>Procesos transparentes y comunicación constante para que cada paso tenga respaldo.</p>
+          </article>
+
+          <article class="card benefit-card reveal">
+            <h3>Modernidad</h3>
+            <p>Una visión actual del mercado y del hogar, pensada para estilos de vida contemporáneos.</p>
+          </article>
+
+          <article class="card benefit-card reveal">
+            <h3>Valor</h3>
+            <p>Decisiones enfocadas en funcionalidad, rentabilidad y bienestar a largo plazo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Contacto</h2>
+          <p>Cuéntanos qué necesitas y construiremos una ruta clara para acompañarte.</p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tipo">Tipo de interés</label>
+              <select id="tipo" name="tipo" required>
+                <option value="">Seleccione una opción</option>
+                <option value="vivienda">Vivienda</option>
+                <option value="inversion">Inversión</option>
+                <option value="hogar">Hogar</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar consulta</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-side">
+            <aside class="contact-info reveal">
+              <h3>Información de Contacto</h3>
+              <p><strong>Teléfono:</strong> +57 300 000 0000</p>
+              <p><strong>Email:</strong> contacto@domitia.com</p>
+              <p><strong>Dirección:</strong> Bogotá, Colombia</p>
+              <div class="socials">
+                <a class="social-icon" href="#" aria-label="Facebook">Fb</a>
+                <a class="social-icon" href="#" aria-label="Instagram">Ig</a>
+                <a class="social-icon" href="#" aria-label="LinkedIn">In</a>
+                <a class="social-icon social-whatsapp" href="#" aria-label="WhatsApp">Wa</a>
+              </div>
+            </aside>
+
+            <div class="showcase-card reveal" aria-label="Presentación de marca DOMITIA">
+              <div class="showcase-inner">
+                <img src="assets/logo-domitia.jpg" alt="Marca DOMITIA">
+                <div>
+                  <h3>DOMITIA</h3>
+                  <p>Soluciones para vivienda, patrimonio y hogar con una estética sobria y una ejecución confiable.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo-mark logo-mark--small">
+          <img class="logo-img" src="assets/logo-domitia.jpg" alt="Logo DOMITIA">
+        </div>
+        <p>Confianza, elegancia y visión estratégica para vivienda, inversión y bienestar en el hogar.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Enlaces</h4>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <div class="footer-socials">
+        <h4>Redes</h4>
+        <div class="socials">
+          <a class="social-icon" href="#" aria-label="Facebook">Fb</a>
+          <a class="social-icon" href="#" aria-label="Instagram">Ig</a>
+          <a class="social-icon" href="#" aria-label="LinkedIn">In</a>
+          <a class="social-icon social-whatsapp" href="#" aria-label="WhatsApp">Wa</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 DOMITIA. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
